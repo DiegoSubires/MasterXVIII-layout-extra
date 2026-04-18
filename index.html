@@ -4,10 +4,250 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
     <title>layout-extra</title>
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <header class="header">
+        <div class="toolbar">
+          <input type="text" placeholder="Buscar embutido..." />
+          <span>Usuario: Diego</span>
+        </div>
+        <div class="app-name">
+          <div class="app-name">
+            <img
+              src="src/assets/logo.png"
+              alt="Logo Embutidos Curados"
+              class="app-logo"
+            />
+            <h1>Embutidos Curados S.A.</h1>
+          </div>
+        </div>
+      </header>
+
+      <div class="content-wrapper">
+        <nav class="nav-menu">
+          <h2 class="menu-title">CATEGORÍAS</h2>
+          <ul>
+            <li>Jamones</li>
+            <li>Chorizos</li>
+            <li>Lomos</li>
+          </ul>
+        </nav>
+
+        <main class="main-content">
+          <article class="product-card">
+            <div class="product-image-container">
+              <img
+                src="src/assets/salchichon-oca-foie.jpg"
+                alt="Salchichón de Oca y Foie"
+              />
+            </div>
+            <div class="product-info">
+              <span class="origin-label">Delicatessen</span>
+              <h3>Salchichón de Oca</h3>
+              <p class="description">
+                Exclusiva combinación de magro de oca y foie entrefino de
+                primera.
+              </p>
+              <div class="specs">
+                <span>Gourmet</span>
+                <span>Sabor: Suave</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image-container">
+              <img src="src/assets/fuet-pretzel.jpg" alt="Fuet con Pretzel" />
+            </div>
+            <div class="product-info">
+              <span class="origin-label">Innovación</span>
+              <h3>Fuet-Pretzel</h3>
+              <p class="description">
+                El mejor fuet artesano con la forma típica del pretzel.
+              </p>
+              <div class="specs">
+                <span>Crujiente</span>
+                <span>Contraste: Salado</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image-container">
+              <img
+                src="src/assets/salchichon-funcional.jpg"
+                alt="Salchichón Funcional"
+              />
+            </div>
+            <div class="product-info">
+              <span class="origin-label">Línea Salud</span>
+              <h3>Salchichón Funcional</h3>
+              <p class="description">
+                Reducido en grasas saturadas y enriquecido con ácidos grasos
+                naturales.
+              </p>
+              <div class="specs">
+                <span>Healthy</span>
+                <span>Bajo en Sal</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image-container">
+              <img
+                src="src/assets/salchichon-trufado.webp"
+                alt="Salchichón trufado"
+              />
+            </div>
+            <div class="product-info">
+              <span class="origin-label">Fruits de la Terra</span>
+              <h3>Salchichón Trufado</h3>
+              <p class="description">
+                Elaborado con magros seleccionados y trufa negra de la mejor
+                calidad.
+              </p>
+              <div class="specs">
+                <span>Curación: 3 meses</span>
+                <span>Aroma: Intenso</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image-container">
+              <img
+                src="src/assets/salchichon-marinero.jpg"
+                alt="Salchichón marinero"
+              />
+            </div>
+            <div class="product-info">
+              <span class="origin-label">Edición Especial</span>
+              <h3>Salchichón Marinero</h3>
+              <p class="description">
+                Un toque innovador con especias marinas que realzan su sabor
+                tradicional.
+              </p>
+              <div class="specs">
+                <span>Curación: 4 meses</span>
+                <span>Sabor: Único</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image-container">
+              <img
+                src="src/assets/salchichon-vic.webp"
+                alt="Salchichón de Vic"
+              />
+            </div>
+            <div class="product-info">
+              <span class="origin-label">IGP de Vic</span>
+              <h3>Salchichón de Vic</h3>
+              <p class="description">
+                Tradición centenaria elaborada con pimienta en grano y secado
+                lento.
+              </p>
+              <div class="specs">
+                <span>Curación: 6 meses</span>
+                <span>Certificado: IGP</span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-container">
+              <img
+                src="src/assets/chorizo-olga.avif"
+                alt="Chorizo de la Abuela Olga"
+              />
+            </div>
+            <div class="product-info">
+              <span class="origin-label">Receta Tradicional</span>
+              <h3>Chorizo Olga</h3>
+              <p class="description">
+                Elaborado siguiendo la receta familiar con pimentón de la Vera y
+                curación en bodega de piedra.
+              </p>
+              <div class="specs">
+                <span>Intensidad: Alta</span>
+                <span>Artesano</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image-container">
+              <img src="src/assets/nduja.webp" alt="N'duja Calabresa" />
+            </div>
+            <div class="product-info">
+              <span class="origin-label">Especialidad Italiana</span>
+              <h3>N'duja Gourmet</h3>
+              <p class="description">
+                Chorizo picante para untar. Textura cremosa ideal para tostas o
+                potenciar salsas de pasta.
+              </p>
+              <div class="specs">
+                <span>Gusto: Picante</span>
+                <span>Untable</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image-container">
+              <img
+                src="src/assets/chorizo-pamplona.jpg"
+                alt="Chorizo de Pamplona"
+              />
+            </div>
+            <div class="product-info">
+              <span class="origin-label">Navarra</span>
+              <h3>Chorizo Pamplona</h3>
+              <p class="description">
+                Clásico de picado fino y textura firme. Un equilibrio perfecto
+                entre magro de cerdo y especias.
+              </p>
+              <div class="specs">
+                <span>Picado: Fino</span>
+                <span>Curación: 3 meses</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image-container">
+              <img
+                src="src/assets/morcon-iberico.jpg"
+                alt="Morcón Ibérico de Bellota"
+              />
+            </div>
+            <div class="product-info">
+              <span class="origin-label">Joyas Ibéricas</span>
+              <h3>Morcón Ibérico</h3>
+              <p class="description">
+                Pieza noble de gran calibre. Sabor intenso y veteado excepcional
+                de cerdos de bellota.
+              </p>
+              <div class="specs">
+                <span>Premium</span>
+                <span>Corte a mano</span>
+              </div>
+            </div>
+          </article>
+        </main>
+      </div>
+
+      <footer class="footer">
+        <p>&copy; 2026 Embutidos Curados S.A. - Tradición en cada bocado.</p>
+      </footer>
+    </div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

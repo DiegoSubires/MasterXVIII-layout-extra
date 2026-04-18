@@ -1,0 +1,9 @@
+@use "styles/variables" as v;
+@use "styles/reset";
+@use "styles/layout";
+@use "styles/card";
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}

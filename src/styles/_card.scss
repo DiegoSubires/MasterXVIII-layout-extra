@@ -1,0 +1,84 @@
+@use "variables" as v;
+
+@mixin card-shadow {
+  box-shadow: v.$shadow-soft;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  &:hover {
+    box-shadow: v.$shadow-strong;
+    transform: translateY(-5px);
+  }
+}
+
+.product-card {
+  @include card-shadow;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+
+  .product-image-container {
+    height: 250px;
+    background-color: white;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+  }
+
+  &:hover .product-image-container img {
+    transform: scale(1.1);
+  }
+
+  .product-info {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+
+    .origin-label {
+      color: v.$color-secondary;
+      font-size: 0.75rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    h3 {
+      color: v.$color-primary;
+      font-family: v.$font-gourmet;
+      margin: 8px 0;
+      font-size: 1.3rem;
+    }
+
+    .description {
+      font-size: 0.9rem;
+      color: v.$color-text-light;
+      line-height: 1.4;
+      margin-bottom: 15px;
+    }
+
+    .specs {
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+
+      span {
+        background: v.$color-bg-main;
+        padding: 4px 10px;
+        border-radius: 4px;
+        color: v.$color-primary-dark;
+        font-weight: 500;
+      }
+    }
+  }
+}
